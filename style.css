@@ -1,0 +1,136 @@
+/* Colors and fonts */
+
+
+body {
+  background-color: #F1D4D4 ;
+  color: rgb(30, 30, 30);
+  line-height: 1.4;
+  text-justify: center;
+}
+
+h1, h2 {
+  color: #4D5629
+}
+
+h1 {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:30px;
+  letter-spacing: 7px;
+}
+
+h2 {
+  font-family: "Limelight", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  font-weight: lighter;
+  text-transform:uppercase;
+}
+
+
+p{
+  font-family: "Rouge Script", cursive;
+  font-weight: 400;
+  font-size: 25px;
+  font-style: normal;
+
+}
+
+a {
+  text-decoration: none;
+  color: #60682E;
+  font-weight: bold;
+}
+
+a:hover {
+  color: rgb(217, 62, 155);
+}
+
+
+/* class*/
+
+.img-circle {
+  border-radius: 50%;
+  width:175px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.card-white {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(217, 62, 155,0.2);
+  text-align: center;
+}
+
+.btn-color {
+  background-color:#60682E;
+  color:white;
+  padding : 10px 15px;
+  border-radius: 4px ;
+  transition: color 0.3s;
+}
+
+.btn-color:hover {
+  background-color:rgb(217, 62, 155);
+  color:white;
+}
+
+.list-inline {
+  list-style:none;
+  padding-left: 0px;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+
+.list-inline i {
+  font-size: 40px;
+  color: #60682E;
+  transition: color 0.3s;
+}
+
+.list-inline i:hover {
+  color: rgb(217, 62, 155);
+}
+
+/* id */
+
+#introduction p {
+  margin-bottom: 40px;
+
+}
+
+
+
+@media (max-width: 600px) {
+  .card-white {
+    max-width: 100%;
+    padding: 20px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .container {
+    width: 95%;
+  }
+
+  .card-white {
+    padding: 15px;
+  }
+}
+
